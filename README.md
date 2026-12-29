@@ -1,14 +1,14 @@
-📚 The Price is Right
+📚 RAG Course App
 
 A Retrieval-Augmented Generation (RAG) based course application designed to make learning and accessing course-related information easier through AI-powered interactions.
 
-🔗 Live Demo: https://rag-course-app.onrender.com/?utm_source=chatgpt.com
+🔗 Live Demo: RAG Course App
 
-🔗 GitHub Repository: The Price is Right
+🔗 GitHub Repository: Rag-Course-app
 
 🚀 Overview
 
-The Price is Right App is a project built around the concept of Retrieval-Augmented Generation (RAG).
+The RAG Course App is a project built around the concept of Retrieval-Augmented Generation (RAG).
 
 RAG combines information retrieval with Large Language Models (LLMs) to generate responses using relevant external knowledge rather than relying entirely on the model's pre-trained knowledge.
 
@@ -32,7 +32,7 @@ Lucide React	Icons
 Docker	Containerization
 Nginx	Web server
 📂 Project Structure
-'''text
+text
 Rag-Course-app/
 │
 ├── public/              # Static assets
@@ -45,7 +45,7 @@ Rag-Course-app/
 ├── tsconfig.json        # TypeScript configuration
 ├── vite.config.ts       # Vite configuration
 └── README.md            # Project documentation
-'''
+
 ⚙️ Getting Started
 
 Follow these steps to run the project locally.
@@ -58,24 +58,25 @@ Node.js
 npm (comes with Node.js)
 Git
 1. Clone the Repository
-
+'''bash
 git clone https://github.com/GNFbunny/Rag-Course-app.git
-
+'''
 2. Navigate to the Project Directory
-
+bash
 cd Rag-Course-app
 
 3. Install Dependencies
-
+bash
 npm install
 
 4. Start the Development Server
-
+bash
 npm run dev
 
 
 The application will be available at:
 
+text
 http://localhost:5173
 
 📦 Available Scripts
@@ -90,18 +91,26 @@ The repository includes a Dockerfile for containerizing the application.
 
 To build the Docker image:
 
+bash
 docker build -t rag-course-app .
 
 
 To run the container:
 
+bash
 docker run -p 8080:80 rag-course-app
 
 
 The application should then be accessible at:
 
+text
 http://localhost:8080
 
+🌐 Live Deployment
+
+You can access the deployed application here:
+
+🚀 RAG Course App – Live Demo
 
 🎯 Learning Objectives
 
