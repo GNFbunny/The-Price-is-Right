@@ -8,12 +8,10 @@
 
 ## 🚀 Overview
 
-The RAG Course App is a project built around the concept of Retrieval-Augmented Generation (RAG).
+> The RAG Course App is a project built around the concept of Retrieval-Augmented Generation (RAG).
 
-RAG combines information retrieval with Large Language Models (LLMs) to generate responses using relevant external knowledge rather than relying entirely on the model's pre-trained knowledge.
+RAG combines information retrieval with Large Language Models (LLMs) to generate responses using relevant external knowledge rather than relying entirely on the model's pre-trained knowledge. The goal of this project is to explore how AI-powered applications can make course-related information more accessible and interactive.
 
-The goal of this project is to explore how AI-powered applications can make course-related information more accessible and interactive.
----
 ## ✨ Features
 * **RAG-Based Application:** Built around the Retrieval-Augmented Generation concept.
 * **Interactive Interface:** A modern frontend built with React and TypeScript.
@@ -22,7 +20,7 @@ The goal of this project is to explore how AI-powered applications can make cour
 * **Production Build:** Optimized frontend build using Vite.
 * **Docker Support:** Includes a Dockerfile for containerized deployment.
 * **Nginx Configuration:** Includes Nginx configuration for serving the application.
----
+
 ## 🛠️ Tech Stack
 * Technology	Purpose
 * React	Frontend library
@@ -32,7 +30,7 @@ The goal of this project is to explore how AI-powered applications can make cour
 * Lucide React	Icons
 * Docker	Containerization
 * Nginx	Web server
----
+
 ## 📂 Project Structure
 ```text
 Rag-Course-app/
@@ -94,38 +92,38 @@ The repository includes a Dockerfile for containerizing the application.
 
 To build the Docker image:
 
-bash
+```bash
 docker build -t rag-course-app .
-
+```
 
 To run the container:
 
-bash
+```bash
 docker run -p 8080:80 rag-course-app
-
+```
 
 The application should then be accessible at:
 
-text
+```text
 http://localhost:8080
-
-🌐 Live Deployment
+```
+## 🌐 Live Deployment
 
 You can access the deployed application here:
 
-🚀 RAG Course App – Live Demo
+🚀 RAG Course App – https://rag-course-app.onrender.com/?utm_source=chatgpt.com
 
-🎯 Learning Objectives
+## 🎯 Learning Objectives
 
 This project explores:
 
-Understanding Retrieval-Augmented Generation (RAG).
-Building modern AI-oriented web applications.
-Working with React and TypeScript.
-Integrating modern frontend development tools.
-Containerizing applications with Docker.
-Preparing applications for deployment.
-🤝 Contributing
+* Understanding Retrieval-Augmented Generation (RAG).
+* Building modern AI-oriented web applications.
+* Working with React and TypeScript.
+* Integrating modern frontend development tools.
+* Containerizing applications with Docker.
+* Preparing applications for deployment.
+## 🤝 Contributing
 
 Contributions, suggestions, and improvements are welcome!
 
@@ -133,8 +131,8 @@ Fork this repository.
 Create a new branch.
 Make your changes.
 Submit a pull request.
-📄 License
+## 📄 License
 
 This project is available for learning and educational purposes. Add an appropriate open-source license if you intend to permit reuse and redistribution.
 
-⭐ If you find this project interesting, consider giving the repository a star!
+### **⭐ If you find this project interesting, consider giving the repository a star!**
