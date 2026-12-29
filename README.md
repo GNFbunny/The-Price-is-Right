@@ -58,25 +58,24 @@ Node.js
 npm (comes with Node.js)
 Git
 1. Clone the Repository
-bash
+
 git clone https://github.com/GNFbunny/Rag-Course-app.git
 
 2. Navigate to the Project Directory
-bash
+
 cd Rag-Course-app
 
 3. Install Dependencies
-bash
+
 npm install
 
 4. Start the Development Server
-bash
+
 npm run dev
 
 
 The application will be available at:
 
-text
 http://localhost:5173
 
 📦 Available Scripts
@@ -91,26 +90,18 @@ The repository includes a Dockerfile for containerizing the application.
 
 To build the Docker image:
 
-bash
 docker build -t rag-course-app .
 
 
 To run the container:
 
-bash
 docker run -p 8080:80 rag-course-app
 
 
 The application should then be accessible at:
 
-text
 http://localhost:8080
 
-🌐 Live Deployment
-
-You can access the deployed application here:
-
-🚀 RAG Course App – Live Demo
 
 🎯 Learning Objectives
 
