@@ -32,7 +32,7 @@ Lucide React	Icons
 Docker	Containerization
 Nginx	Web server
 📂 Project Structure
-text
+'''text
 Rag-Course-app/
 │
 ├── public/              # Static assets
@@ -45,7 +45,7 @@ Rag-Course-app/
 ├── tsconfig.json        # TypeScript configuration
 ├── vite.config.ts       # Vite configuration
 └── README.md            # Project documentation
-
+'''
 ⚙️ Getting Started
 
 Follow these steps to run the project locally.
