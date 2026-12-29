@@ -1,14 +1,14 @@
-📚 RAG Course App
+📚 The Price is Right
 
 A Retrieval-Augmented Generation (RAG) based course application designed to make learning and accessing course-related information easier through AI-powered interactions.
 
-🔗 Live Demo: RAG Course App
+🔗 Live Demo: https://rag-course-app.onrender.com/?utm_source=chatgpt.com
 
-🔗 GitHub Repository: Rag-Course-app
+🔗 GitHub Repository: The Price is Right
 
 🚀 Overview
 
-The RAG Course App is a project built around the concept of Retrieval-Augmented Generation (RAG).
+The Price is Right App is a project built around the concept of Retrieval-Augmented Generation (RAG).
 
 RAG combines information retrieval with Large Language Models (LLMs) to generate responses using relevant external knowledge rather than relying entirely on the model's pre-trained knowledge.
 
