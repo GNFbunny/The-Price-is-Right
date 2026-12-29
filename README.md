@@ -1,77 +1,137 @@
-LIVE APP LINK --> https://rag-course-app.onrender.com/
+📚 RAG Course App
 
-# React + TypeScript + Vite
+A Retrieval-Augmented Generation (RAG) based course application designed to make learning and accessing course-related information easier through AI-powered interactions.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔗 Live Demo: RAG Course App
 
-Currently, two official plugins are available:
+🔗 GitHub Repository: Rag-Course-app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚀 Overview
 
-## React Compiler
+The RAG Course App is a project built around the concept of Retrieval-Augmented Generation (RAG).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+RAG combines information retrieval with Large Language Models (LLMs) to generate responses using relevant external knowledge rather than relying entirely on the model's pre-trained knowledge.
 
-## Expanding the ESLint configuration
+The goal of this project is to explore how AI-powered applications can make course-related information more accessible and interactive.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+✨ Features
+RAG-Based Application: Built around the Retrieval-Augmented Generation concept.
+Interactive Interface: A modern frontend built with React and TypeScript.
+Responsive Design: Designed to provide a consistent user experience across devices.
+Modern UI: Styled using Tailwind CSS.
+Production Build: Optimized frontend build using Vite.
+Docker Support: Includes a Dockerfile for containerized deployment.
+Nginx Configuration: Includes Nginx configuration for serving the application.
+🛠️ Tech Stack
+Technology	Purpose
+React	Frontend library
+TypeScript	Type safety
+Vite	Development and build tooling
+Tailwind CSS	Styling
+Lucide React	Icons
+Docker	Containerization
+Nginx	Web server
+📂 Project Structure
+text
+Rag-Course-app/
+│
+├── public/              # Static assets
+├── src/                 # Application source code
+│
+├── Dockerfile           # Docker configuration
+├── nginx.conf           # Nginx configuration
+├── index.html           # HTML entry point
+├── package.json         # Dependencies and scripts
+├── tsconfig.json        # TypeScript configuration
+├── vite.config.ts       # Vite configuration
+└── README.md            # Project documentation
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+⚙️ Getting Started
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Follow these steps to run the project locally.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Prerequisites
 
-```
+Make sure you have installed:
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Node.js
+npm (comes with Node.js)
+Git
+1. Clone the Repository
+bash
+git clone https://github.com/GNFbunny/Rag-Course-app.git
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+2. Navigate to the Project Directory
+bash
+cd Rag-Course-app
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+3. Install Dependencies
+bash
+npm install
 
-```
+4. Start the Development Server
+bash
+npm run dev
+
+
+The application will be available at:
+
+text
+http://localhost:5173
+
+📦 Available Scripts
+Command	Description
+npm run dev	Starts the development server
+npm run build	Builds the application for production
+npm run preview	Previews the production build
+npm run lint	Runs ESLint checks
+🐳 Docker
+
+The repository includes a Dockerfile for containerizing the application.
+
+To build the Docker image:
+
+bash
+docker build -t rag-course-app .
+
+
+To run the container:
+
+bash
+docker run -p 8080:80 rag-course-app
+
+
+The application should then be accessible at:
+
+text
+http://localhost:8080
+
+🌐 Live Deployment
+
+You can access the deployed application here:
+
+🚀 RAG Course App – Live Demo
+
+🎯 Learning Objectives
+
+This project explores:
+
+Understanding Retrieval-Augmented Generation (RAG).
+Building modern AI-oriented web applications.
+Working with React and TypeScript.
+Integrating modern frontend development tools.
+Containerizing applications with Docker.
+Preparing applications for deployment.
+🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome!
+
+Fork this repository.
+Create a new branch.
+Make your changes.
+Submit a pull request.
+📄 License
+
+This project is available for learning and educational purposes. Add an appropriate open-source license if you intend to permit reuse and redistribution.
+
+⭐ If you find this project interesting, consider giving the repository a star!
