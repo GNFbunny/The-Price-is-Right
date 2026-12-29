@@ -1,38 +1,40 @@
-📚 RAG Course App
+# 📚 RAG Course App
 
 A Retrieval-Augmented Generation (RAG) based course application designed to make learning and accessing course-related information easier through AI-powered interactions.
 
-🔗 Live Demo: RAG Course App
+## 🔗 Live Demo: RAG Course App
 
-🔗 GitHub Repository: Rag-Course-app
+## 🔗 GitHub Repository: Rag-Course-app
 
-🚀 Overview
+## 🚀 Overview
 
 The RAG Course App is a project built around the concept of Retrieval-Augmented Generation (RAG).
 
 RAG combines information retrieval with Large Language Models (LLMs) to generate responses using relevant external knowledge rather than relying entirely on the model's pre-trained knowledge.
 
 The goal of this project is to explore how AI-powered applications can make course-related information more accessible and interactive.
-
-✨ Features
-RAG-Based Application: Built around the Retrieval-Augmented Generation concept.
-Interactive Interface: A modern frontend built with React and TypeScript.
-Responsive Design: Designed to provide a consistent user experience across devices.
-Modern UI: Styled using Tailwind CSS.
-Production Build: Optimized frontend build using Vite.
-Docker Support: Includes a Dockerfile for containerized deployment.
-Nginx Configuration: Includes Nginx configuration for serving the application.
-🛠️ Tech Stack
-Technology	Purpose
-React	Frontend library
-TypeScript	Type safety
-Vite	Development and build tooling
-Tailwind CSS	Styling
-Lucide React	Icons
-Docker	Containerization
-Nginx	Web server
-📂 Project Structure
-text
+---
+## ✨ Features
+* **RAG-Based Application:** Built around the Retrieval-Augmented Generation concept.
+* **Interactive Interface:** A modern frontend built with React and TypeScript.
+* **Responsive Design:** Designed to provide a consistent user experience across devices.
+* **Modern UI:** Styled using Tailwind CSS.
+* **Production Build:** Optimized frontend build using Vite.
+* **Docker Support:** Includes a Dockerfile for containerized deployment.
+* **Nginx Configuration:** Includes Nginx configuration for serving the application.
+---
+## 🛠️ Tech Stack
+* Technology	Purpose
+* React	Frontend library
+* TypeScript	Type safety
+* Vite	Development and build tooling
+* Tailwind CSS	Styling
+* Lucide React	Icons
+* Docker	Containerization
+* Nginx	Web server
+---
+## 📂 Project Structure
+```text
 Rag-Course-app/
 │
 ├── public/              # Static assets
@@ -45,8 +47,8 @@ Rag-Course-app/
 ├── tsconfig.json        # TypeScript configuration
 ├── vite.config.ts       # Vite configuration
 └── README.md            # Project documentation
-
-⚙️ Getting Started
+```
+## ⚙️ Getting Started
 
 Follow these steps to run the project locally.
 
@@ -58,34 +60,35 @@ Node.js
 npm (comes with Node.js)
 Git
 1. Clone the Repository
-'''bash
+```bash
 git clone https://github.com/GNFbunny/Rag-Course-app.git
-'''
+```
 2. Navigate to the Project Directory
-bash
+```bash
 cd Rag-Course-app
-
+```
 3. Install Dependencies
-bash
+```bash
 npm install
-
+```
 4. Start the Development Server
-bash
+```bash
 npm run dev
-
+```
 
 The application will be available at:
 
-text
+```text
 http://localhost:5173
-
-📦 Available Scripts
-Command	Description
+```
+## 📦 Available Scripts
+```Command	Description
 npm run dev	Starts the development server
 npm run build	Builds the application for production
 npm run preview	Previews the production build
 npm run lint	Runs ESLint checks
-🐳 Docker
+```
+## 🐳 Docker
 
 The repository includes a Dockerfile for containerizing the application.
 
