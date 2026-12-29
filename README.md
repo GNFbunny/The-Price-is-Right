@@ -1,10 +1,10 @@
-# 📚 RAG Course App
+# 📚 The Price is Right
 
-A Retrieval-Augmented Generation (RAG) based course application designed to make learning and accessing course-related information easier through AI-powered interactions.
+> A Retrieval-Augmented Generation (RAG) based course application designed to make learning and accessing course-related information easier through AI-powered interactions.
 
-## 🔗 Live Demo: RAG Course App
+🔗 Live Demo: https://rag-course-app.onrender.com/?utm_source=chatgpt.com
 
-## 🔗 GitHub Repository: Rag-Course-app
+🔗 GitHub Repository: The Price is Right
 
 ## 🚀 Overview
 
